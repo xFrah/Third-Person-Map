@@ -1,6 +1,6 @@
-package com.fdimo.thirdpersonmaps.platform;
+package com.fdimo.thirdpersonmap.platform;
 
-import com.fdimo.thirdpersonmaps.platform.services.IPlatformHelper;
+import com.fdimo.thirdpersonmap.platform.services.IPlatformHelper;
 import net.neoforged.fml.ModList;
 import net.neoforged.fml.loading.FMLEnvironment;
 

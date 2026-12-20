@@ -1,4 +1,4 @@
-package com.fdimo.thirdpersonmaps.platform.services;
+package com.fdimo.thirdpersonmap.platform.services;
 
 public interface IPlatformHelper {
 

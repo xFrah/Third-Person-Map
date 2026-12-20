@@ -1,6 +1,6 @@
-package com.fdimo.thirdpersonmaps.mixin;
+package com.fdimo.thirdpersonmap.mixin;
 
-import com.fdimo.thirdpersonmaps.client.ThirdPersonMapRenderer;
+import com.fdimo.thirdpersonmap.client.ThirdPersonMapRenderer;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.renderer.entity.state.AvatarRenderState;
@@ -27,7 +27,7 @@ public abstract class MixinHumanoidModel<T extends HumanoidRenderState> {
             method = "setupAnim(Lnet/minecraft/client/renderer/entity/state/HumanoidRenderState;)V",
             at = @At("TAIL")
     )
-    private void thirdPersonMaps$poseMapArms(T state, CallbackInfo ci) {
+    private void thirdPersonMap$poseMapArms(T state, CallbackInfo ci) {
         if (!(state instanceof AvatarRenderState) || state.isUsingItem) {
             return;
         }

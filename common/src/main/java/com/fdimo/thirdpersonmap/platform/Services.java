@@ -1,7 +1,7 @@
-package com.fdimo.thirdpersonmaps.platform;
+package com.fdimo.thirdpersonmap.platform;
 
-import com.fdimo.thirdpersonmaps.Constants;
-import com.fdimo.thirdpersonmaps.platform.services.IPlatformHelper;
+import com.fdimo.thirdpersonmap.Constants;
+import com.fdimo.thirdpersonmap.platform.services.IPlatformHelper;
 
 import java.util.ServiceLoader;
 

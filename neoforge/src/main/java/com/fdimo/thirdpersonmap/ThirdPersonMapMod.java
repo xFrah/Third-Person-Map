@@ -1,12 +1,12 @@
-package com.fdimo.thirdpersonmaps;
+package com.fdimo.thirdpersonmap;
 
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 
 @Mod(Constants.MOD_ID)
-public class ThirdPersonMapsMod {
+public class ThirdPersonMapMod {
 
-    public ThirdPersonMapsMod(IEventBus eventBus) {
+    public ThirdPersonMapMod(IEventBus eventBus) {
         CommonClass.init();
     }
 }

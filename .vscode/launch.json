@@ -16,7 +16,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\fdimo\\Desktop\\Third Person Maps\\neoforge\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dthird_person_maps%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\neoforge\\bin\\main"
+        "-Dfml.modFolders\u003dthird_person_map%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\neoforge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\neoforge\\run",
       "env": {},
@@ -38,7 +38,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\fdimo\\Desktop\\Third Person Maps\\neoforge\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dthird_person_maps%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\neoforge\\bin\\main"
+        "-Dfml.modFolders\u003dthird_person_map%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\neoforge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\neoforge\\run",
       "env": {},
@@ -60,7 +60,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\fdimo\\Desktop\\Third Person Maps\\neoforge\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dthird_person_maps%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\neoforge\\bin\\main"
+        "-Dfml.modFolders\u003dthird_person_map%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\neoforge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\neoforge\\run",
       "env": {},

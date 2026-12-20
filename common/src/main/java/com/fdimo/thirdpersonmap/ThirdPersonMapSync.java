@@ -1,4 +1,4 @@
-package com.fdimo.thirdpersonmaps;
+package com.fdimo.thirdpersonmap;
 
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.protocol.Packet;
