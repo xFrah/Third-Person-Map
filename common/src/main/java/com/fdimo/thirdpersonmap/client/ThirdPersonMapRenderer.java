@@ -26,7 +26,6 @@ import net.minecraft.world.level.saveddata.maps.MapId;
 import net.minecraft.world.level.saveddata.maps.MapItemSavedData;
 
 import java.io.InputStream;
-import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -48,10 +47,6 @@ public final class ThirdPersonMapRenderer {
 
     // Cached pixel-exact extruded border quads per texture (handles torn edges & notches/"rientranze")
     private static final Map<Identifier, List<EdgeQuad>> EDGE_CACHE = new HashMap<>();
-
-    // Cached MapRenderer draw/submit method so one jar works on both 26.3 and 26.4
-    private static boolean mapRenderMethodResolved = false;
-    private static Method mapRenderMethod = null;
 
     private record EdgeQuad(
             float x0, float y0, float z0, float u0, float v0,
@@ -206,77 +201,8 @@ public final class ThirdPersonMapRenderer {
             MapRenderer mapRenderer = Minecraft.getInstance().getMapRenderer();
             MapRenderState mapRenderState = new MapRenderState();
             mapRenderer.extractRenderState(mapId, mapData, mapRenderState);
-            crossVersionRenderMapCanvas(mapRenderer, mapRenderState, poseStack, submitNodeCollector, packedLight);
+            mapRenderer.render(mapRenderState, poseStack, submitNodeCollector, false, packedLight);
             poseStack.popPose();
-        }
-    }
-
-    private static void crossVersionRenderMapCanvas(
-            MapRenderer mapRenderer,
-            MapRenderState mapRenderState,
-            PoseStack poseStack,
-            SubmitNodeCollector submitNodeCollector,
-            int packedLight
-    ) {
-        if (!mapRenderMethodResolved) {
-            mapRenderMethodResolved = true;
-            for (Method candidate : MapRenderer.class.getMethods()) {
-                if (candidate.getDeclaringClass() != MapRenderer.class) {
-                    continue;
-                }
-                if (candidate.getName().equals("extractRenderState")) {
-                    continue;
-                }
-                Class<?>[] params = candidate.getParameterTypes();
-                boolean hasState = false;
-                boolean hasPose = false;
-                boolean supported = true;
-                for (Class<?> p : params) {
-                    if (MapRenderState.class.isAssignableFrom(p)) {
-                        hasState = true;
-                    } else if (PoseStack.class.isAssignableFrom(p)) {
-                        hasPose = true;
-                    } else if (p.isInstance(submitNodeCollector)
-                            || p == boolean.class || p == Boolean.class
-                            || p == int.class || p == Integer.class) {
-                        // supported
-                    } else {
-                        supported = false;
-                        break;
-                    }
-                }
-                if (hasState && hasPose && supported) {
-                    mapRenderMethod = candidate;
-                    break;
-                }
-            }
-        }
-
-        if (mapRenderMethod == null) {
-            return;
-        }
-
-        try {
-            Class<?>[] params = mapRenderMethod.getParameterTypes();
-            Object[] args = new Object[params.length];
-            int intIndex = 0;
-            for (int i = 0; i < params.length; i++) {
-                Class<?> p = params[i];
-                if (MapRenderState.class.isAssignableFrom(p)) {
-                    args[i] = mapRenderState;
-                } else if (PoseStack.class.isAssignableFrom(p)) {
-                    args[i] = poseStack;
-                } else if (p.isInstance(submitNodeCollector)) {
-                    args[i] = submitNodeCollector;
-                } else if (p == boolean.class || p == Boolean.class) {
-                    args[i] = Boolean.FALSE;
-                } else if (p == int.class || p == Integer.class) {
-                    args[i] = (intIndex == 0) ? packedLight : 0;
-                    intIndex++;
-                }
-            }
-            mapRenderMethod.invoke(mapRenderer, args);
-        } catch (Exception ignored) {
         }
     }
 
