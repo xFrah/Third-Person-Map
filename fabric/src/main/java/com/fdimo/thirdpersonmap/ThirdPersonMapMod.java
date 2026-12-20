@@ -1,8 +1,8 @@
-package com.fdimo.thirdpersonmaps;
+package com.fdimo.thirdpersonmap;
 
 import net.fabricmc.api.ModInitializer;
 
-public class ThirdPersonMapsMod implements ModInitializer {
+public class ThirdPersonMapMod implements ModInitializer {
 
     @Override
     public void onInitialize() {

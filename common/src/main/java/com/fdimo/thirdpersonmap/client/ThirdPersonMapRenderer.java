@@ -1,4 +1,4 @@
-package com.fdimo.thirdpersonmaps.client;
+package com.fdimo.thirdpersonmap.client;
 
 import com.mojang.blaze3d.platform.NativeImage;
 import com.mojang.blaze3d.vertex.PoseStack;

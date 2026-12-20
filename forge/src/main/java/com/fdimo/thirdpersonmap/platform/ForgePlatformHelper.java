@@ -1,6 +1,6 @@
-package com.fdimo.thirdpersonmaps.platform;
+package com.fdimo.thirdpersonmap.platform;
 
-import com.fdimo.thirdpersonmaps.platform.services.IPlatformHelper;
+import com.fdimo.thirdpersonmap.platform.services.IPlatformHelper;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.loading.FMLLoader;
 

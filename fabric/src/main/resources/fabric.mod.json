@@ -16,10 +16,10 @@
     "environment": "*",
     "entrypoints": {
         "main": [
-            "com.fdimo.thirdpersonmaps.ThirdPersonMapsMod"
+            "com.fdimo.thirdpersonmap.ThirdPersonMapMod"
         ],
         "client": [
-            "com.fdimo.thirdpersonmaps.client.ThirdPersonMapsClient"
+            "com.fdimo.thirdpersonmap.client.ThirdPersonMapClient"
         ]
     },
     "mixins": [

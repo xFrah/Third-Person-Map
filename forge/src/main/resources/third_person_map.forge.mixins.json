@@ -1,8 +1,7 @@
 {
     "required":  true,
     "minVersion":  "0.8",
-    "package":  "com.fdimo.thirdpersonmaps.mixin",
-    "refmap":  "${mod_id}.refmap.json",
+    "package":  "com.fdimo.thirdpersonmap.mixin",
     "compatibilityLevel":  "JAVA_17",
     "mixins":  [
 

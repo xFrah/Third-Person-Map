@@ -1,6 +1,6 @@
-package com.fdimo.thirdpersonmaps.mixin;
+package com.fdimo.thirdpersonmap.mixin;
 
-import com.fdimo.thirdpersonmaps.client.ThirdPersonMapRenderer;
+import com.fdimo.thirdpersonmap.client.ThirdPersonMapRenderer;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.model.ArmedModel;
 import net.minecraft.client.model.EntityModel;
@@ -28,7 +28,7 @@ public abstract class MixinItemInHandLayer<T extends LivingEntity, M extends Ent
     }
 
     @Inject(method = "renderArmWithItem", at = @At("HEAD"), cancellable = true)
-    private void thirdPersonMaps$renderHeldMap(
+    private void thirdPersonMap$renderHeldMap(
             LivingEntity livingEntity,
             ItemStack itemStack,
             ItemDisplayContext displayContext,

@@ -1,6 +1,6 @@
-package com.fdimo.thirdpersonmaps.mixin;
+package com.fdimo.thirdpersonmap.mixin;
 
-import com.fdimo.thirdpersonmaps.client.ThirdPersonMapRenderer;
+import com.fdimo.thirdpersonmap.client.ThirdPersonMapRenderer;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.world.entity.HumanoidArm;
@@ -29,7 +29,7 @@ public abstract class MixinHumanoidModel<T extends LivingEntity> {
             method = "setupAnim(Lnet/minecraft/world/entity/LivingEntity;FFFFF)V",
             at = @At("TAIL")
     )
-    private void thirdPersonMaps$poseMapArms(
+    private void thirdPersonMap$poseMapArms(
             T entity,
             float limbSwing,
             float limbSwingAmount,

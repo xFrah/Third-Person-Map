@@ -1,4 +1,4 @@
-package com.fdimo.thirdpersonmaps;
+package com.fdimo.thirdpersonmap;
 
 public class CommonClass {
 

@@ -16,7 +16,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\fdimo\\Desktop\\MultiLoader-Template\\neoforge\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dthird_person_maps%%C:\\Users\\fdimo\\Desktop\\MultiLoader-Template\\neoforge\\bin\\main"
+        "-Dfml.modFolders\u003dthird_person_map%%C:\\Users\\fdimo\\Desktop\\MultiLoader-Template\\neoforge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\neoforge\\run",
       "console": "internalConsole",
@@ -37,7 +37,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\fdimo\\Desktop\\MultiLoader-Template\\neoforge\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dthird_person_maps%%C:\\Users\\fdimo\\Desktop\\MultiLoader-Template\\neoforge\\bin\\main"
+        "-Dfml.modFolders\u003dthird_person_map%%C:\\Users\\fdimo\\Desktop\\MultiLoader-Template\\neoforge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\neoforge\\run",
       "console": "internalConsole",
@@ -58,7 +58,7 @@
       ],
       "vmArgs": [
         "@C:\\Users\\fdimo\\Desktop\\MultiLoader-Template\\neoforge\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dthird_person_maps%%C:\\Users\\fdimo\\Desktop\\MultiLoader-Template\\neoforge\\bin\\main"
+        "-Dfml.modFolders\u003dthird_person_map%%C:\\Users\\fdimo\\Desktop\\MultiLoader-Template\\neoforge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\neoforge\\run",
       "console": "internalConsole",
@@ -79,11 +79,11 @@
       ],
       "vmArgs": [
         "@C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dthird_person_maps%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
+        "-Dfml.modFolders\u003dthird_person_map%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\forge\\run",
       "env": {
-        "MOD_CLASSES": "third_person_maps%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
+        "MOD_CLASSES": "third_person_map%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -103,11 +103,11 @@
       ],
       "vmArgs": [
         "@C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dthird_person_maps%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
+        "-Dfml.modFolders\u003dthird_person_map%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\forge\\run",
       "env": {
-        "MOD_CLASSES": "third_person_maps%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
+        "MOD_CLASSES": "third_person_map%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"
@@ -127,11 +127,11 @@
       ],
       "vmArgs": [
         "@C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dthird_person_maps%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
+        "-Dfml.modFolders\u003dthird_person_map%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
       ],
       "cwd": "${workspaceFolder}\\forge\\run",
       "env": {
-        "MOD_CLASSES": "third_person_maps%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
+        "MOD_CLASSES": "third_person_map%%C:\\Users\\fdimo\\Desktop\\Third Person Maps\\forge\\bin\\main"
       },
       "console": "internalConsole",
       "shortenCommandLine": "none"

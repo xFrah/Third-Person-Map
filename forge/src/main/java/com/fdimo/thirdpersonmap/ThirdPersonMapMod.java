@@ -1,11 +1,11 @@
-package com.fdimo.thirdpersonmaps;
+package com.fdimo.thirdpersonmap;
 
 import net.minecraftforge.fml.common.Mod;
 
 @Mod(Constants.MOD_ID)
-public class ThirdPersonMapsMod {
+public class ThirdPersonMapMod {
 
-    public ThirdPersonMapsMod() {
+    public ThirdPersonMapMod() {
         CommonClass.init();
     }
 }
