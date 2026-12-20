@@ -201,9 +201,19 @@ public final class ThirdPersonMapRenderer {
             MapRenderer mapRenderer = Minecraft.getInstance().getMapRenderer();
             MapRenderState mapRenderState = new MapRenderState();
             mapRenderer.extractRenderState(mapId, mapData, mapRenderState);
-            mapRenderer.render(mapRenderState, poseStack, submitNodeCollector, false, packedLight);
+            crossVersionRenderMapCanvas(mapRenderer, mapRenderState, poseStack, submitNodeCollector, packedLight);
             poseStack.popPose();
         }
+    }
+
+    private static void crossVersionRenderMapCanvas(
+            MapRenderer mapRenderer,
+            MapRenderState mapRenderState,
+            PoseStack poseStack,
+            SubmitNodeCollector submitNodeCollector,
+            int packedLight
+    ) {
+        mapRenderer.submit(mapRenderState, poseStack, submitNodeCollector, false, packedLight);
     }
 
     private static List<EdgeQuad> getOrBuildEdgeQuads(Identifier texture) {
